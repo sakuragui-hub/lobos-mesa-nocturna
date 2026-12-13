@@ -1,6 +1,6 @@
 // Caché local sin cobertura para LOBOS · Cuaderno del narrador.
 // No envía ningún dato de partida a servidores externos.
-const CACHE_NAME = 'lobos-narrador-v1.2';
+const CACHE_NAME = 'lobos-narrador-v1.3';
 const ASSETS = [
   './',
   './index.html',
@@ -42,6 +42,14 @@ self.addEventListener('fetch', (event) => {
     }
     return response;
   });
+
+  const isCode = /\.(html|js|css|webmanifest)$/i.test(url.pathname) || url.pathname.endsWith('/');
+  if (isCode) {
+    event.respondWith(
+      revalidate.catch(() => caches.match(request, { ignoreSearch: true }).then((cached) => cached || Response.error()))
+    );
+    return;
+  }
 
   event.respondWith(
     caches.match(request, { ignoreSearch: true }).then((cached) => {

@@ -96,10 +96,10 @@ main:not(:has(.intro-grid)) { background: linear-gradient(90deg, #080d14c9, #080
 .card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .role-card { border: 1px solid #7c93aa55; border-radius: 8px; overflow: hidden; background: linear-gradient(145deg, #1c2935f5, #111b27fa); position: relative; display: flex; flex-direction: column; box-shadow: 0 4px 16px #0002; }
 .role-card.chosen { border-color: #dab87bc7; box-shadow: inset 0 2px 0 #e5bd7d, 0 4px 16px #0002; }
-.role-art { height: 88px; position: relative; display: grid; place-items: center; background: linear-gradient(180deg, #9fbcd408, #9fbcd412); color: #c5d4e1; margin: 10px 12px 0; border-bottom: 1px solid #9fbcd433; }
-.role-art.wolf, .role-art.whitewolf { color: #dec2b5; background: linear-gradient(180deg, #d6ac8d06, #d6ac8d15); }
+.role-art { height: 108px; padding: 8px 0 6px; position: relative; display: grid; place-items: center; background: linear-gradient(180deg, #9fbcd408, #9fbcd414); color: #c5d4e1; margin: 10px 12px 0; border-bottom: 1px solid #9fbcd433; }
+.role-art.wolf, .role-art.whitewolf { color: #dec2b5; background: linear-gradient(180deg, #d6ac8d08, #d6ac8d17); }
 .role-art.witch, .role-art.seer { color: #bdcadf; }
-.role-art svg { width: 54px; height: 54px; }
+.role-art svg { width: 84px; height: 84px; filter: drop-shadow(0 5px 12px #0007); }
 .role-body { padding: 16px 14px 7px; flex: 1; }
 .role-body h3 { font: 600 16px/1.3 var(--sans); letter-spacing: -.015em; margin-bottom: 9px; }
 .role-body p { font-size: 12px; line-height: 1.6; color: var(--muted); margin: 0 0 8px; }
@@ -122,8 +122,8 @@ main:not(:has(.intro-grid)) { background: linear-gradient(90deg, #080d14c9, #080
 .toolbar { display: flex; gap: 12px; flex-wrap: wrap; margin: 0 0 22px; }
 .toolbar input { flex: 1; min-width: 160px; }
 .field, select { border: 1px solid #7d94aa8c; border-radius: 7px; background: #111c29; color: var(--ink); padding: 11px 12px; min-height: 44px; max-width: 100%; }
-.catalog-card .role-art { height: 80px; }
-.catalog-card .role-art svg { width: 48px; height: 48px; }
+.catalog-card .role-art { height: 98px; }
+.catalog-card .role-art svg { width: 76px; height: 76px; }
 .catalog-card .role-body p { font-size: 12px; }
 .supported { color: var(--green); font-size: 11px; }
 .unsupported { color: #d0c1aa; font-size: 11px; }
@@ -149,7 +149,7 @@ button.seat:hover:not(:disabled):not(.selected) { background: #2b3d4f; border-co
 .selection-caption { min-height: 25px; font-size: 13px; color: var(--gold); }
 .register-layout { max-width: 850px; }
 .register-heading { display: flex; align-items: center; gap: 18px; margin-bottom: 24px; }
-.register-heading .symbol { width: 56px; height: 56px; color: #cddae7; }
+.register-heading .symbol { width: 72px; height: 72px; color: #cddae7; flex-shrink: 0; filter: drop-shadow(0 5px 14px #0008); }
 .register-heading h1 { font-size: 34px; margin: 0; }
 .progress-track { height: 2px; background: #51627380; margin-bottom: 32px; }
 .progress-track div { height: 100%; background: var(--gold); }
@@ -204,7 +204,7 @@ summary { cursor: pointer; padding: 7px 0; min-height: 44px; }
 .vote-summary span { background: var(--panel2); border: 1px solid #73879a66; padding: 5px 9px; border-radius: 4px; font-size: 12px; }
 .log-item { border-left: 1px solid #8096aa; padding: 0 0 16px 13px; font-size: 12px; color: var(--muted); }
 .winner { padding: 22px 0; }
-.winner .symbol { width: 70px; height: 70px; color: #cddae7; margin-bottom: 20px; }
+.winner .symbol { width: 96px; height: 96px; color: #cddae7; margin-bottom: 20px; filter: drop-shadow(0 6px 18px #0008); }
 .winner h1 { font-size: 46px; }
 .timer { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 18px 0; }
 .timer output { font: 300 30px var(--sans); min-width: 70px; font-variant-numeric: tabular-nums; }
@@ -217,12 +217,13 @@ summary { cursor: pointer; padding: 7px 0; min-height: 44px; }
 .veil h1 { font-size: 38px; }
 .veil p { color: var(--muted); font-size: 15px; }
 .veil .eyebrow { color: var(--gold); font-size: 10px; }
-.seer-private .symbol { width: 110px; height: 110px; margin: 12px 0 24px; color: #d7e2eb; }
+.seer-private .symbol { width: 140px; height: 140px; margin: 12px 0 24px; color: #d7e2eb; filter: drop-shadow(0 8px 24px #000a); }
 .boot { padding: 80px; text-align: center; }
 .boot p { color: var(--muted); }
 dialog { background: #101b27; color: var(--ink); border: 1px solid #9aaec28c; border-radius: 12px; padding: 30px; max-width: 560px; width: calc(100% - 30px); max-height: 85vh; overflow-y: auto; box-shadow: 0 24px 80px #000b; }
 dialog::backdrop { background: #04080ee0; backdrop-filter: blur(5px); }
-dialog .role-art { width: 110px; height: 90px; margin: 0 auto 24px; }
+dialog .role-art { width: 118px; height: 112px; margin: 0 auto 20px; background: none; border-bottom: 0; }
+dialog .role-art svg { width: 102px; height: 102px; }
 dialog h2 { margin-bottom: 18px; }
 dialog p { font-size: 14px; color: var(--muted); }
 dialog .close-modal { float: right; background: none; border: 0; font-size: 24px; padding: 0 6px; min-width: 44px; min-height: 44px; }
@@ -320,8 +321,8 @@ dialog .close-modal { float: right; background: none; border: 0; font-size: 24px
   .page-heading h1 { font-size: 33px; }
   .page-heading .pill { font-size: 11px; }
   .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  .role-art { height: 75px; margin-left: 10px; margin-right: 10px; }
-  .role-art svg { width: 48px; height: 48px; }
+  .role-art { height: 94px; margin-left: 10px; margin-right: 10px; }
+  .role-art svg { width: 72px; height: 72px; }
   .role-body { padding: 13px 11px 7px; }
   .role-body h3 { font-size: 15px; }
   .role-body p { font-size: 12px; }
@@ -343,7 +344,7 @@ dialog .close-modal { float: right; background: none; border: 0; font-size: 24px
   .footer-note { padding: 20px 22px; flex-direction: column; gap: 8px; font-size: 9px; }
   .action-row .primary { flex: 1; }
   .register-heading h1 { font-size: 29px; }
-  .register-heading .symbol { width: 44px; height: 44px; flex-shrink: 0; }
+  .register-heading .symbol { width: 58px; height: 58px; flex-shrink: 0; }
   .game-layout { gap: 24px; }
   .game-header { margin-bottom: 18px; }
   .winner h1 { font-size: 35px; }
