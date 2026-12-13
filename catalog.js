@@ -1,0 +1,42 @@
+// Catálogo informativo. Solo supported:true tiene un flujo implementado.
+// Iconos propios mediante símbolos; no reproduce ilustraciones del juego.
+export const ROLES = [
+  { id: 'villager', name: 'Aldeano', team: 'village', icon: '⌂', expansion: 'Base', summary: 'Investiga y vota durante el día.', supported: true, max: 24 },
+  { id: 'wolf', name: 'Hombre Lobo', team: 'wolves', icon: '☾', expansion: 'Base', summary: 'La manada elige una víctima nocturna.', supported: true, max: 8 },
+  { id: 'seer', name: 'Vidente', team: 'village', icon: '◉', expansion: 'Base', summary: 'Consulta una identidad cada noche.', supported: true, max: 1 },
+  { id: 'witch', name: 'Bruja', team: 'village', icon: '⚗', expansion: 'Base', summary: 'Una curación y un veneno por partida.', supported: true, max: 1 },
+  { id: 'hunter', name: 'Cazador', team: 'village', icon: '⌖', expansion: 'Base', summary: 'Al morir dispara a otra persona viva.', supported: true, max: 1 },
+  { id: 'cupid', name: 'Cupido', team: 'village', icon: '♡', expansion: 'Base', summary: 'Une a dos enamorados al comenzar.', supported: true, max: 1 },
+  { id: 'guard', name: 'Protector', team: 'village', icon: '⛨', expansion: 'Luna Nueva', summary: 'Protege de la manada; no repite objetivo dos noches seguidas.', supported: true, max: 1 },
+  { id: 'bear', name: 'Domador de Osos', team: 'village', icon: '♧', expansion: 'Personajes', summary: 'El oso avisa de lobos vecinos vivos.', supported: true, max: 1 },
+  { id: 'whitewolf', name: 'Hombre Lobo Albino', team: 'solo', icon: '◐', expansion: 'Personajes', summary: 'Lobo blanco: busca sobrevivir solo.', supported: true, max: 1 },
+  { id: 'thief', name: 'Ladrón', team: 'variable', icon: '◇', expansion: 'Base', summary: 'Puede cambiar su carta inicial.', supported: false, max: 1 },
+  { id: 'littlegirl', name: 'Niña Pequeña', team: 'village', icon: '✧', expansion: 'Base', summary: 'Espía a los lobos arriesgándose.', supported: false, max: 1 },
+  { id: 'sheriff', name: 'Alguacil', team: 'office', icon: '★', expansion: 'Base', summary: 'Cargo adicional: voto doble.', supported: false, max: 1 },
+  { id: 'elder', name: 'Anciano', team: 'village', icon: '♜', expansion: 'Luna Nueva', summary: 'Resiste un primer ataque; su muerte tiene consecuencias especiales.', supported: false, max: 1 },
+  { id: 'idiot', name: 'Tonto de la Aldea', team: 'village', icon: '¿', expansion: 'Luna Nueva', summary: 'Puede sobrevivir al voto, perdiendo su derecho a votar.', supported: false, max: 1 },
+  { id: 'scapegoat', name: 'Cabeza de Turco', team: 'village', icon: '≠', expansion: 'Luna Nueva', summary: 'Muere con un empate; decide quién votará después.', supported: false, max: 1 },
+  { id: 'piper', name: 'Flautista', team: 'solo', icon: '♫', expansion: 'Luna Nueva', summary: 'Busca encantar a todos los demás supervivientes.', supported: false, max: 1 },
+  { id: 'purevillager', name: 'Aldeano-Aldeano', team: 'village', icon: '⌂⌂', expansion: 'Personajes', summary: 'Identidad aldeana pública.', supported: false, max: 1 },
+  { id: 'sisters', name: 'Dos Hermanas', team: 'village', icon: 'Ⅱ', expansion: 'Personajes', summary: 'Se reconocen entre sí.', supported: false, max: 2 },
+  { id: 'brothers', name: 'Tres Hermanos', team: 'village', icon: 'Ⅲ', expansion: 'Personajes', summary: 'Se reconocen entre sí.', supported: false, max: 3 },
+  { id: 'angel', name: 'Ángel', team: 'solo', icon: '✩', expansion: 'Personajes', summary: 'Busca una eliminación inicial.', supported: false, max: 1 },
+  { id: 'rustyknight', name: 'Caballero de la Espada Oxidada', team: 'village', icon: '⚔', expansion: 'Personajes', summary: 'Su muerte infecta a un lobo.', supported: false, max: 1 },
+  { id: 'judge', name: 'Juez Tartamudo', team: 'village', icon: '§', expansion: 'Personajes', summary: 'Puede convocar otra votación.', supported: false, max: 1 },
+  { id: 'maid', name: 'Abnegada Sirvienta', team: 'variable', icon: '♙', expansion: 'Personajes', summary: 'Adopta una identidad eliminada.', supported: false, max: 1 },
+  { id: 'actor', name: 'Comediante', team: 'village', icon: '☯', expansion: 'Personajes', summary: 'Utiliza poderes preparados.', supported: false, max: 1 },
+  { id: 'fox', name: 'Zorro', team: 'village', icon: '⋈', expansion: 'Personajes', summary: 'Investiga tríos de vecinos.', supported: false, max: 1 },
+  { id: 'sectarian', name: 'Abominable Sectario', team: 'solo', icon: '⊘', expansion: 'Personajes', summary: 'Persigue a un grupo.', supported: false, max: 1 },
+  { id: 'wildchild', name: 'Niño Salvaje', team: 'variable', icon: '♧', expansion: 'Personajes', summary: 'Puede convertirse en lobo.', supported: false, max: 1 },
+  { id: 'wolfdog', name: 'Perro Lobo', team: 'variable', icon: '↔', expansion: 'Personajes', summary: 'Elige su bando inicial.', supported: false, max: 1 },
+  { id: 'bigbadwolf', name: 'Lobo Feroz', team: 'wolves', icon: '☾☾', expansion: 'Personajes', summary: 'Puede añadir otro ataque.', supported: false, max: 1 },
+  { id: 'wolfather', name: 'Infecto Padre de todos los Lobos', team: 'wolves', icon: '☾✦', expansion: 'Personajes', summary: 'Puede convertir una víctima.', supported: false, max: 1 },
+  { id: 'gypsy', name: 'Gitana', team: 'village', icon: '✺', expansion: 'Personajes', summary: 'Utiliza eventos de Espiritismo.', supported: false, max: 1 },
+  { id: 'bailiff', name: 'Guardia', team: 'office', icon: '⚑', expansion: 'Personajes', summary: 'Cargo que gestiona eventos.', supported: false, max: 1 },
+];
+
+export const SOURCES = [
+  { title: 'Reglamento oficial · juego base', url: 'https://cdn.svc.asmodee.net/production-asmodeees/uploads/2023/06/LMELG01ES_RULES_HOMBRES-LOBO-DE-CASTRONEGRO.pdf' },
+  { title: 'Reglamento oficial · Luna Nueva', url: 'https://cdn.svc.asmodee.net/production-asmodeees/uploads/2023/06/WerewolvesNewMoon_ES_Rules-1.pdf' },
+  { title: 'Reglamento oficial · Personajes', url: 'https://cdn.svc.asmodee.net/production-asmodeees/uploads/2023/06/WerewolvesCharacters_ES_Rules.pdf' },
+];
